@@ -6,7 +6,7 @@ flags:
     - key: module_launches
       name: Launches
       type: BOOLEAN_FLAG_TYPE
-      enabled: true
+      enabled: false
       description: Infrastructure provisioning and launch management
     - key: module_api-catalog
       name: API Catalog
