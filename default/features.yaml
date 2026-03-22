@@ -1,0 +1,30 @@
+version: "1.5"
+namespace:
+    key: default
+    name: Default
+flags:
+    - key: module_launches
+      name: Launches
+      type: BOOLEAN_FLAG_TYPE
+      enabled: false
+      description: Infrastructure provisioning and launch management
+    - key: module_api-catalog
+      name: API Catalog
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true
+      description: API schema cataloging and documentation
+    - key: module_knowledge
+      name: Knowledge
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true
+      description: Collaborative knowledge sharing and documentation
+    - key: module_templates
+      name: Templates
+      type: BOOLEAN_FLAG_TYPE
+      enabled: true
+      description: Application scaffolding templates
+    - key: module_container-registry
+      name: Container Registry
+      type: BOOLEAN_FLAG_TYPE
+      enabled: false
+      description: Orbit built-in container registry
